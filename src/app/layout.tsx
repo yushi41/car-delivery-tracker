@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     icon: "/icon.png",
     apple: "/apple-icon.png",
   },
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "納車待ち管理アプリ",
+  },
 };
 
 export default function RootLayout({
