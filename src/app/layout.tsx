@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "中古車の納車待ち状況を美しく管理",
   icons: {
     icon: "/icon.png",
-    apple: "/apple-icon.png",
+    apple: "/icon.png",
   },
 };
 
